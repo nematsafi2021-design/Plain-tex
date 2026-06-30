@@ -1,2 +1,5 @@
 # Plain-tex
-main.py
+main.py 
+Phyton 
+print("Nemat AI started")
+
